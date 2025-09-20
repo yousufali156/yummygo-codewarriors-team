@@ -1,1 +1,1 @@
-# yummygo-codewarriors-team
+# yummygo-code-warriors-team
